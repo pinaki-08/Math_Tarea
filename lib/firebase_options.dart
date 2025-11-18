@@ -27,10 +27,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.macOS:
         return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -44,38 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDNtxa1Va5ki02aHusaXuL0zw5oZ4wSkC8',
-    appId: '1:478678510102:web:80602a5b0e782e7e3ce337',
-    messagingSenderId: '478678510102',
-    projectId: 'mathtarea-c6f74',
-    authDomain: 'mathtarea-c6f74.firebaseapp.com',
-    storageBucket: 'mathtarea-c6f74.appspot.com',
-    measurementId: 'G-YZC8SML65T',
+    apiKey: 'AIzaSyAd2M-75RFjWbUzTzoOz4Zf5U9E7xEziaU',
+    appId: '1:381163624092:web:cb6e229f5bd6ecc0813f59',
+    messagingSenderId: '381163624092',
+    projectId: 'mathtarea-bfe9d',
+    authDomain: 'mathtarea-bfe9d.firebaseapp.com',
+    storageBucket: 'mathtarea-bfe9d.firebasestorage.app',
+    measurementId: 'G-5PF2NK2DD9',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB7fHASsbdQWL-LwzXd0DfPQHICjZvrJWQ',
-    appId: '1:478678510102:android:eceaeea8b3e2d1ac3ce337',
-    messagingSenderId: '478678510102',
-    projectId: 'mathtarea-c6f74',
-    storageBucket: 'mathtarea-c6f74.appspot.com',
+    apiKey: 'AIzaSyCShk5FW9Re05VBsB0jFRRMzq8yjizS9Hs',
+    appId: '1:381163624092:android:0115576186f8b3ef813f59',
+    messagingSenderId: '381163624092',
+    projectId: 'mathtarea-bfe9d',
+    storageBucket: 'mathtarea-bfe9d.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBQBEAe1QNv_p0hAbtroPl9E50h0uMa5d8',
-    appId: '1:478678510102:ios:60ff8727d114bf393ce337',
-    messagingSenderId: '478678510102',
-    projectId: 'mathtarea-c6f74',
-    storageBucket: 'mathtarea-c6f74.appspot.com',
+    apiKey: 'AIzaSyBtaZftIZly9oarzs3Ln55wBrUFx3nfPRU',
+    appId: '1:381163624092:ios:dbee04abb2b973d9813f59',
+    messagingSenderId: '381163624092',
+    projectId: 'mathtarea-bfe9d',
+    storageBucket: 'mathtarea-bfe9d.firebasestorage.app',
     iosBundleId: 'com.example.mathtarea',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBQBEAe1QNv_p0hAbtroPl9E50h0uMa5d8',
-    appId: '1:478678510102:ios:bf70ee01043d837f3ce337',
-    messagingSenderId: '478678510102',
-    projectId: 'mathtarea-c6f74',
-    storageBucket: 'mathtarea-c6f74.appspot.com',
-    iosBundleId: 'com.example.mathtarea.RunnerTests',
+    apiKey: 'AIzaSyBtaZftIZly9oarzs3Ln55wBrUFx3nfPRU',
+    appId: '1:381163624092:ios:dbee04abb2b973d9813f59',
+    messagingSenderId: '381163624092',
+    projectId: 'mathtarea-bfe9d',
+    storageBucket: 'mathtarea-bfe9d.firebasestorage.app',
+    iosBundleId: 'com.example.mathtarea',
   );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyAd2M-75RFjWbUzTzoOz4Zf5U9E7xEziaU',
+    appId: '1:381163624092:web:39d509426c006192813f59',
+    messagingSenderId: '381163624092',
+    projectId: 'mathtarea-bfe9d',
+    authDomain: 'mathtarea-bfe9d.firebaseapp.com',
+    storageBucket: 'mathtarea-bfe9d.firebasestorage.app',
+    measurementId: 'G-BHK6JWM6CC',
+  );
+
 }

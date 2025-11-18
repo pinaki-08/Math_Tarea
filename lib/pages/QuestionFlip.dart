@@ -80,8 +80,24 @@ class QuestionFlipPage extends StatelessWidget {
         } else if (snapshot.hasError) {
           return Text('Error: ${snapshot.error}');
         } else {
-          List<QuizQuestion> questions = snapshot.data!;
-          QuizQuestion question = questions[currentQuestionIndex];
+          final questions = snapshot.data ?? const <QuizQuestion>[];
+          if (questions.isEmpty) {
+            return Scaffold(
+              appBar: appBar(context),
+              body: const Center(
+                child: Text(
+                  'No questions are available for this level yet.',
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontFamily: 'Comic Neue',
+                    fontWeight: FontWeight.bold,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+            );
+          }
+          final question = questions[currentQuestionIndex];
 
           return Scaffold(
               appBar: appBar(context),
